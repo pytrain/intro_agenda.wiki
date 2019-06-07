@@ -21,10 +21,10 @@
 | 09:00 - 09:45 | Functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/functions_modules/Functions.ipynb) | Bruce |
 | 09:45 - 10:30 | Modules | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/functions_modules/Modules.ipynb) | Bruce |
 | 10:30 - 10:45 | **Break** | | |
-| 14:00 - 15:00 | Introduction to NumPy | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/numpy/IntroNumPy.ipynb) | Jules |
-| 12:00 - 13:00 | **Lunch Break** | | |
-| 13:00 - 14:00 | Reading & Writing Files | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/io/File_IO.ipynb) | Megan |
 | 10:45 - 12:00 | The `datetime` Module | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/datetime/Datetime.ipynb) | Bruce |
+| 12:00 - 13:00 | **Lunch Break** | | |
+| 13:00 - 14:00 | Introduction to NumPy | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/numpy/IntroNumPy.ipynb) | Jules |
+| 14:00 - 15:00 | Reading & Writing Files | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/io/File_IO.ipynb) | Megan |
 | 15:00 - 15:15 | **Break** | | |
 | 15:15 - 16:30 | Basic Visualizations with Matplotlib | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/viz/IntroMatplotlib.ipynb) | Megan |
 | 16:30 - 16:45 | **Feedback Session** | | |

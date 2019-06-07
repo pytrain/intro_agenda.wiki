@@ -1,5 +1,3 @@
-# GSFC Introductory Python Bootcamp
-
 ## Day 1:
 | Time | Lecture Topic | Interactive Link | Lecturer |
 |------|---------------|------------------|----------|

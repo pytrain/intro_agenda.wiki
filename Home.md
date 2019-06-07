@@ -3,8 +3,8 @@
 ## Day 1:
 | Time | Lecture Topic | Interactive Link | Lecturer |
 |------|---------------|------------------|----------|
-| 08:30 - 09:30 | Preparing your Computer | | |
-| 09:30 - 09:45 | Welcome & Opening Remarks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/welcome/welcome.ipynb) | Brent |
+| 08:30 - 09:30 | Preparing your Computer | | Jules |
+| 09:30 - 09:45 | Welcome & Opening Remarks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/welcome/welcome.ipynb) | Jules |
 | 09:45 - 10:30 | Basic Shell Syntax | | Jules |
 | 10:30 - 10:45 | **Break** | | |
 | 11:00 - 12:00 | Launching Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/run_python/run.ipynb) | Jules |

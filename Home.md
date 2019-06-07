@@ -12,8 +12,8 @@
 | 13:00 - 14:00 | Basic Data Types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/data_types/Python_basic_data_types.ipynb) | Jules |
 | 14:00 - 15:00 | Advanced Data Types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/data_types/Python_advanced_data_types.ipynb) | Carlos |
 | 15:00 - 15:15 | Break | | |
-| 15:15 - 16:00 | Conditional Statements | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/conditional_logic/conditionals.ipynb) | Carlos |
-| 16:00 - 17:00 | Loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/loops/loops.ipynb) | Carlos |
+| 15:15 - 16:00 | Conditional Statements | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/conditional_logic/conditionals.ipynb) | Jules |
+| 16:00 - 17:00 | Loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/loops/loops.ipynb) | Jules |
 
 ## Day 2: June 13
 | Time | Lecture Topic | Interactive Link | Lecturer |

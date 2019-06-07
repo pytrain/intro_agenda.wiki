@@ -11,16 +11,16 @@
 | 10:30 - 10:45 | Break | | |
 | 11:00 - 12:00 | Launching Python |  | Jules |
 | 12:00 - 13:00 | Lunch Break | | |
-| 13:00 - 14:00 | Basic Data Types |  | Jules |
+| 13:00 - 14:00 | Basic Data Types |  | Bruce |
 | 14:00 - 15:00 | Advanced Data Types |  | Carlos |
 | 15:00 - 15:15 | Break | | |
-| 15:15 - 16:00 | Conditional Statements |  | Jules |
+| 15:15 - 16:00 | Conditional Statements |  | Bruce |
 | 16:00 - 17:00 | Loops |  | Jules |
 
 ## Day 2:
 | Time | Lecture Topic | Interactive Link | Lecturer |
 |------|---------------|------------------|----------|
-| 09:00 - 09:45 | Functions |  | Jules |
+| 09:00 - 09:45 | Functions |  | Bruce |
 | 09:45 - 10:30 | Modules |  | Bruce |
 | 10:30 - 10:45 | Break | | |
 | 10:45 - 12:00 | The `datetime` Module |  | Jules |

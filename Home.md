@@ -27,4 +27,4 @@
 | 14:00 - 15:00 | Introduction to NumPy | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/numpy/IntroNumPy.ipynb) | Jules |
 | 15:00 - 15:15 | **Break** | | |
 | 15:15 - 16:30 | Basic Visualizations with Matplotlib | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/viz/IntroMatplotlib.ipynb) | Megan |
-| 16:30 - 16:45 | Feedback Session | | |
+| 16:30 - 16:45 | **Feedback Session** | | |

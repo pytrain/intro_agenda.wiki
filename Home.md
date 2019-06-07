@@ -8,7 +8,7 @@
 | 08:30 - 09:30 | Preparing your Computer | | Jules |
 | 09:30 - 09:45 | Welcome & Opening Remarks |  | Jules |
 | 09:45 - 10:30 | Basic Shell Syntax | | Jules |
-| 10:30 - 10:45 <td colspan=1>**Break**
+| 10:30 - 10:45 <td colspan=3>**Break**</td>
 | 11:00 - 12:00 | Launching Python |  | Jules |
 | 12:00 - 13:00 | **Lunch Break** | | |
 | 13:00 - 14:00 | Basic Data Types |  | Bruce |

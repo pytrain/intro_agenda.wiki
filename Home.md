@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/welcome/welcome.ipynb)
 
-## Day 1: June 12
+## Day 1:
 | Time | Lecture Topic | Interactive Link | Lecturer |
 |------|---------------|------------------|----------|
 | 08:30 - 09:30 | Preparing your Computer | | Jules |
@@ -17,7 +17,7 @@
 | 15:15 - 16:00 | Conditional Statements |  | Jules |
 | 16:00 - 17:00 | Loops |  | Jules |
 
-## Day 2: June 13
+## Day 2:
 | Time | Lecture Topic | Interactive Link | Lecturer |
 |------|---------------|------------------|----------|
 | 09:00 - 09:45 | Functions |  | Jules |

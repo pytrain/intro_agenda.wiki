@@ -4,7 +4,7 @@
 | Time | Lecture Topic | Interactive Link | Lecturer |
 |------|---------------|------------------|----------|
 | 09:00 - 09:45 | Welcome, Opening Remarks, and Setup | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/welcome/welcome.ipynb) | Brent |
-| 09:45 - 10:30 | Launching Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/run_python/run.ipynb) | Jules |
+| 09:45 - 10:30 | Launching Python | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/run_python/run.ipynb) | Brent |
 | 10:30 - 10:45 | **Break** | | |
 | 10:45 - 12:00 | Basic Data Types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/data_types/Python_basic_data_types.ipynb) | Bruce |
 | 12:00 - 13:00 | **Lunch Break** | | |

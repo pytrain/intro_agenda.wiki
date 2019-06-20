@@ -13,7 +13,7 @@
 | 13:30 - 14:00 | Functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/functions_modules/Functions.ipynb) | |
 | 14:00 - 14:15 | **Break** | | |
 | 14:15 - 15:00 | Reading & Writing Files | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/io/File_IO.ipynb) | |
-| 15:00 - 15:45 | NumPy | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/io/File_IO.ipynb) | |
+| 15:00 - 15:45 | Introduction to NumPy | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/numpy/IntroNumPy.ipynb) | |
 | 15:45 - 16:00 | **Break** | | |
 | 16:00 - 16:45 | Basic Visualizations with Matplotlib | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/viz/IntroMatplotlib.ipynb) | |
 | 16:45 - 17:00 | **Feedback Session** | | |

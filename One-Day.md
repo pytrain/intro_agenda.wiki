@@ -10,9 +10,9 @@
 | 11:30 - 12:00 | Loops | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/loops/loops.ipynb) | Brent |
 | 12:00 - 13:00 | **Lunch Break** | | |
 | 13:00 - 14:00 | Advanced Data Types | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pytrain/data_types/blob/master/Python_data_structures.ipynb) | |
-| 14:00 - 15:00 | Functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/functions_modules/Functions.ipynb) | |
+| 14:00 - 15:00 | Functions | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/functions_modules/Functions.ipynb) | Brent |
 | 15:00 - 15:15 | **Break** | | |
 | 15:15 - 16:00 | Reading & Writing Files | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/io/File_IO.ipynb) | |
 | 16:00 - 16:15 | **Break** | | |
-| 16:15 - 17:00 | Basic Visualizations with Matplotlib | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/viz/IntroMatplotlib.ipynb) | |
+| 16:15 - 17:00 | Basic Visualizations with Matplotlib | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/astg606/BeginnerPython/blob/master/viz/IntroMatplotlib.ipynb) | Brent |
 | 17:00 - 17:20 | **Feedback Session** | | |
